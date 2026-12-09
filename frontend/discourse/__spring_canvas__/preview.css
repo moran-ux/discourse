@@ -1,0 +1,32 @@
+/* Preview-only approximation: Discourse SCSS cannot be compiled here (no sass available). */
+:root{--primary:#222;--secondary:#fff;--tertiary:#0088cc;--header_background:#fff;--primary-low:#e9e9e9;--primary-medium:#999}
+html,body{margin:0;background:#fff;color:#222;font:14px/1.5 -apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+a{color:#222;text-decoration:none} a:hover{color:#08c}
+ul,ol{list-style:none;margin:0;padding:0}
+button,.btn{font:inherit;border:0;border-radius:4px;padding:6px 12px;background:#e9e9e9;color:#222;cursor:pointer}
+.btn-primary,.sign-up-button{background:#08c;color:#fff}
+.btn-transparent,.btn-flat{background:transparent}
+.d-header{position:sticky;top:0;background:#fff;box-shadow:0 2px 4px -1px rgba(0,0,0,.25);z-index:10}
+.d-header .contents{display:flex;align-items:center;max-width:1110px;margin:0 auto;padding:10px 16px}
+.d-header .title{flex:1;font-size:22px;font-weight:bold}
+.d-header .panel,.d-header-icons{display:flex;gap:8px;align-items:center}
+.d-header-icons{list-style:none}
+.wrap{max-width:1110px;margin:0 auto;padding:0 16px}
+#main-outlet{padding-top:16px}
+.navigation-container,.list-controls{display:flex;gap:8px;margin:8px 0}
+.nav-pills{display:flex;gap:4px} .nav-pills li a{padding:6px 12px;border-radius:4px;display:block}
+.nav-pills li a.active,.nav-pills li.active a{background:#08c;color:#fff}
+.category-breadcrumb{display:flex;gap:8px;margin:8px 0}
+table{width:100%;border-collapse:collapse}
+th{text-align:left;color:#666;font-weight:normal;padding:8px;border-bottom:2px solid #e9e9e9}
+td{padding:10px 8px;border-bottom:1px solid #e9e9e9;vertical-align:top}
+.topic-list .main-link a.title{font-size:16px;font-weight:600}
+.badge-category__wrapper,.badge-wrapper{font-size:12px;margin-right:8px;color:#666}
+.badge-category__name{color:#666}
+img.avatar{width:24px;height:24px;border-radius:50%;margin-right:2px}
+.posters{white-space:nowrap}
+.num,.age,.posts,.views{text-align:right;color:#666;white-space:nowrap}
+.sidebar-wrapper,.skip-link,#skip-link{display:none}
+.topic-list-header{font-size:13px}
+svg{width:1em;height:1em;fill:currentColor}
+.visually-hidden,.sr-only,.sr-only-focusable{position:absolute;left:-9999px}

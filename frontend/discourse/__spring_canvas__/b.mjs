@@ -18,7 +18,7 @@ export function html(entry) {
 <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, viewport-fit=cover">
 <meta name="discourse_current_homepage" content="latest">
 <script>window.EmberENV ??= {}; window.EmberENV._DEFAULT_ASYNC_OBSERVERS = true;</script>
-<script src="/extra-locales/locale.js"></script>
+<link rel="stylesheet" href="/preview-base.css"><script src="/extra-locales/locale.js"></script>
 <meta id="data-discourse-setup" ${a}>
 <meta name="discourse/config/environment" content="${encodeURIComponent(JSON.stringify(envConfig))}" />
 </head>
